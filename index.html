@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo de Plantas Medicinales - NaturaPlantas</title>
+    <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+    <header>
+        <div class="header-container">
+            <div class="logo">
+                <span class="logo-icon">🌿</span>
+                <h1><a href="../index.html" style="color: white; text-decoration: none;">NaturaPlantas</a></h1>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="../index.html">Inicio</a></li>
+                    <li><a href="index.html" class="active">Plantas</a></li>
+                    <li><a href="../remedios/index.html">Remedios</a></li>
+                    <li><a href="../blog/index.html">Blog</a></li>
+                    <li><a href="../contacto/index.html">Contacto</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="container">
+        <!-- Page Header -->
+        <section class="page-header">
+            <h1>Catálogo de Plantas Medicinales</h1>
+            <p>Explora nuestra completa colección de plantas medicinales con información detallada sobre propiedades, usos y preparaciones.</p>
+        </section>
+
+        <!-- Search and Filters -->
+        <section class="search-section">
+            <div class="search-container">
+                <input type="text" class="search-box" id="searchInput" placeholder="Buscar plantas por nombre, propiedad o uso...">
+                <button class="search-btn" id="searchBtn">🔍 Buscar</button>
+            </div>
+            
+            <div class="filter-container">
+                <button class="filter-btn active" data-filter="all">Todas las Plantas</button>
+                <button class="filter-btn" data-filter="digestivo">💊 Digestivas</button>
+                <button class="filter-btn" data-filter="relajante">😴 Relajantes</button>
+                <button class="filter-btn" data-filter="respiratorio">🌬️ Respiratorias</button>
+                <button class="filter-btn" data-filter="antiinflamatorio">🌿 Antiinflamatorias</button>
+            </div>
+        </section>
+
+        <!-- Plants Grid -->
+        <section class="plants-catalog">
+            <div class="plants-grid" id="plantsGrid">
+                <!-- Manzanilla -->
+                <div class="plant-card">
+                    <img src="https://images.unsplash.com/photo-1596638787647-904b822dce64?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Manzanilla" class="plant-img">
+                    <div class="plant-info">
+                        <h3 class="plant-name">Manzanilla</h3>
+                        <p class="plant-scientific">Matricaria chamomilla</p>
+                        <div class="plant-properties">
+                            <span class="property-tag">Digestiva</span>
+                            <span class="property-tag">Relajante</span>
+                            <span class="property-tag">Antiinflamatorio</span>
+                        </div>
+                        <p class="plant-description">Conocida por sus propiedades calmantes y digestivas. Ideal para problemas estomacales, ansiedad y promover el sueño reparador.</p>
+                        <a href="manzanilla.html" class="btn btn-small">🌿 Ver Detalles Completos</a>
+                    </div>
+                </div>
+
+                <!-- Menta -->
+                <div class="plant-card">
+                    <img src="https://images.unsplash.com/photo-1597481499750-3e11b15f1d16?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Menta" class="plant-img">
+                    <div class="plant-info">
+                        <h3 class="plant-name">Menta</h3>
+                        <p class="plant-scientific">Mentha piperita</p>
+                        <div class="plant-properties">
+                            <span class="property-tag">Digestiva</span>
+                            <span class="property-tag">Refrescante</span>
+                            <span class="property-tag">Respiratoria</span>
+                        </div>
+                        <p class="plant-description">Refrescante y estimulante. Excelente para problemas digestivos, congestión nasal y alivio de dolores de cabeza.</p>
+                        <a href="menta.html" class="btn btn-small">🌿 Ver Detalles Completos</a>
+                    </div>
+                </div>
+
+                <!-- Lavanda -->
+                <div class="plant-card">
+                    <img src="https://images.unsplash.com/photo-1597848212624-e6d4bd66d429?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Lavanda" class="plant-img">
+                    <div class="plant-info">
+                        <h3 class="plant-name">Lavanda</h3>
+                        <p class="plant-scientific">Lavandula angustifolia</p>
+                        <div class="plant-properties">
+                            <span class="property-tag">Relajante</span>
+                            <span class="property-tag">Antiséptico</span>
+                            <span class="property-tag">Analgésico</span>
+                        </div>
+                        <p class="plant-description">Conocida por su aroma calmante. Reduce el estrés, promueve el sueño y alivia dolores musculares.</p>
+                        <a href="lavanda.html" class="btn btn-small">🌿 Ver Detalles Completos</a>
+                    </div>
+                </div>
+
+                <!-- Jengibre -->
+                <div class="plant-card">
+                    <img src="https://images.unsplash.com/photo-1574323347407-f5e1ad6d020b?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Jengibre" class="plant-img">
+                    <div class="plant-info">
+                        <h3 class="plant-name">Jengibre</h3>
+                        <p class="plant-scientific">Zingiber officinale</p>
+                        <div class="plant-properties">
+                            <span class="property-tag">Antiinflamatorio</span>
+                            <span class="property-tag">Digestivo</span>
+                            <span class="property-tag">Respiratorio</span>
+                        </div>
+                        <p class="plant-description">Potente raíz con propiedades antiinflamatorias y digestivas. Eficaz contra náuseas, dolor e inflamación.</p>
+                        <a href="jengibre.html" class="btn btn-small">🌿 Ver Detalles Completos</a>
+                    </div>
+                </div>
+
+                <!-- Eucalipto -->
+                <div class="plant-card">
+                    <img src="https://images.unsplash.com/photo-1616604744551-60b49e69c4d5?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Eucalipto" class="plant-img">
+                    <div class="plant-info">
+                        <h3 class="plant-name">Eucalipto</h3>
+                        <p class="plant-scientific">Eucalyptus globulus</p>
+                        <div class="plant-properties">
+                            <span class="property-tag">Respiratorio</span>
+                            <span class="property-tag">Antiséptico</span>
+                            <span class="property-tag">Expectorante</span>
+                        </div>
+                        <p class="plant-description">Excelente para problemas respiratorios. Ayuda a descongestionar las vías respiratorias y aliviar la sinusitis.</p>
+                        <a href="eucalipto.html" class="btn btn-small">🌿 Ver Detalles Completos</a>
+                    </div>
+                </div>
+
+                <!-- Aloe Vera -->
+                <div class="plant-card">
+                    <img src="https://images.unsplash.com/photo-1597848212624-e6d4bd66d429?ixlib=rb-1.2.1&auto=format&fit=crop&w=500&q=60" alt="Aloe Vera" class="plant-img">
+                    <div class="plant-info">
+                        <h3 class="plant-name">Aloe Vera</h3>
+                        <p class="plant-scientific">Aloe barbadensis miller</p>
+                        <div class="plant-properties">
+                            <span class="property-tag">Antiinflamatorio</span>
+                            <span class="property-tag">Cicatrizante</span>
+                            <span class="property-tag">Hidratante</span>
+                        </div>
+                        <p class="plant-description">Conocido por sus propiedades curativas para la piel. Eficaz para quemaduras, heridas y problemas cutáneos.</p>
+                        <a href="aloe-vera.html" class="btn btn-small">🌿 Ver Detalles Completos</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Disclaimer -->
+        <section class="disclaimer">
+            <h3>⚠️ Aviso Importante</h3>
+            <p>La información en este sitio web es de carácter informativo y educativo. No sustituye el consejo de un médico o profesional de la salud calificado. Consulte siempre con un profesional antes de comenzar cualquier tratamiento nuevo.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="logo">
+                <span class="logo-icon">🌿</span>
+                <h2>NaturaPlantas</h2>
+            </div>
+            <div class="footer-links">
+                <a href="../index.html">Inicio</a>
+                <a href="index.html">Plantas</a>
+                <a href="../remedios/index.html">Remedios</a>
+                <a href="../blog/index.html">Blog</a>
+                <a href="../contacto/index.html">Contacto</a>
+            </div>
+            <p class="copyright">© 2023 NaturaPlantas. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="../script.js"></script>
+</body>
+</html>
